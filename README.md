@@ -7,8 +7,8 @@ correctness, deterministic guardrail enforcement, and fail-safe behaviour over
 feature breadth.
 
 See the design documents for the full rationale as reference:
-[High Level Design](./high_level_design_nl2sql_agent.md) ·
-[Low Level Design](./low_level_design_nl2sql_agent.md).
+[High Level Design](./designs/high_level_design_nl2sql_agent.md) ·
+[Low Level Design](./designs/low_level_design_nl2sql_agent.md).
 
 ---
 
